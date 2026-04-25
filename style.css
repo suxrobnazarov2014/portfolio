@@ -1,0 +1,151 @@
+.body {
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    float: right;
+    position: relative;
+    top: -178px;
+    margin-right: 132px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color:black;
+    font-size: 25px;
+    margin-top: 2px;
+    font-family: sans-serif;
+}
+
+
+.me {
+    float: right;
+    position: relative;
+    top: -478px;
+    margin-right: 0px;
+}
+
+
+.ismim {
+    font-size: 45px;
+    font-family: sans-serif;
+}
+
+
+
+.info {
+    margin-left: 123px;
+    margin-top: 214px;
+}
+
+.info p {
+    color: silver;
+    font-size: 24px;
+    font-family: sans-serif;
+}
+
+
+.info h1 {
+    font-family: sans-serif;
+}
+
+
+.navbar button {
+    width: 180px;
+    height: 50px;
+    padding: 15px;
+    border-radius: 24px;
+    position: relative;
+    top: 2px;
+    border: none;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+
+.navbar button:hover {
+    color: black;
+}
+
+
+
+
+
+.link:hover {
+    color: silver;
+}
+
+.info img {
+  width: 20px;
+  height: 20px;
+
+  background: #e5e5e5;   
+  padding: 10px;         
+
+  border-radius: 8px;    
+  margin-right: 10px;
+
+  font-size: 24px;
+
+  margin-top: 78px;
+}
+
+
+
+
+
+
+
+
+
+.photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 150px;
+    border: 2px solid black;
+}
+
+
+
+.about {
+    margin-top: 256px;
+    font-family: sans-serif;
+}
+
+.about h1 {
+    text-align: center;
+    margin-left: 569px;
+    padding: 35px;
+}
+
+
+.section img {
+    border-radius: 850px;
+    margin-left: 1220px;
+    position: relative;
+    top: -170px;
+}
+
+.section p {
+    font-family: sans-serif;
+    font-size: 25px;
+    position: relative;
+    top: 90px;
+    margin-left: 50px;
+}
+
+.img_1:hover {
+    box-shadow: 10px 10px 10px silver;
+}
+
+.section h1 {
+    font-size: 40px;
+}
